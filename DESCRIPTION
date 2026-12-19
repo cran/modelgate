@@ -1,0 +1,32 @@
+Package: modelgate
+Type: Package
+Title: Governance Gate for Statistical and Machine Learning Models
+Version: 0.7.0
+Authors@R: c(
+    person("Adetutu", "Olubusoye", , "olubusoyeadetutu@gmail.com", role = c("aut", "cre")),
+    person("Vangelis", "Oden", role = c("aut", "cph"),
+           comment = "author of bdp-model-gate, the reference Python implementation")
+  )
+Description: Runs a battery of automated checks on a model and its validation
+    data before the model is promoted to production, and returns a single
+    verdict (PASS, NEEDS_REVIEW or BLOCKED) that a pipeline can branch on.
+    The design, thresholds and verdict semantics follow the Python library
+    'bdp-model-gate' (<https://pypi.org/project/bdp-model-gate/>), which this
+    package is a native R port of.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+Depends: R (>= 4.1.0)
+Suggests: testthat (>= 3.0.0), jsonlite
+Config/testthat/edition: 3
+URL: https://github.com/Adetutu-web/modelgate,
+        https://adetutu-web.github.io/modelgate/
+BugReports: https://github.com/Adetutu-web/modelgate/issues
+NeedsCompilation: no
+Packaged: 2026-11-23 23:12:52 UTC; VICTUS 16
+Author: Adetutu Olubusoye [aut, cre],
+  Vangelis Oden [aut, cph] (author of bdp-model-gate, the reference
+    Python implementation)
+Maintainer: Adetutu Olubusoye <olubusoyeadetutu@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-19 17:20:02 UTC
